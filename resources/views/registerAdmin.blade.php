@@ -102,7 +102,7 @@
 <body>
     <div class="form-contenedor">
         <h2 class="form-titulo">Registrar Administrador</h2>
-        <form action="{{ url('/api/register') }}" method="POST">
+        <form action="{{ url('/api/registerPrueba') }}" method="POST">
             @csrf
             <div class="campos-group">
                 <input type="hidden" name="rol" value="admin">

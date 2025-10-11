@@ -6,7 +6,7 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 });
-Route::get('/cliente/register', [AuthController::class, 'viewRegister'])->name('register.view');
+Route::get('/register', [AuthController::class, 'viewRegister'])->name('register.view');
 
 Route::get('/admin/register', [AuthController::class, 'viewRegisterAdmin'])->name('registeradmin.view');
 

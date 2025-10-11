@@ -22,6 +22,7 @@ use App\Http\Controllers\TicketController;
 Route::post('/login', [AuthController::class, 'login'])->name('login');
 
 Route::post('/register', [AuthController::class, 'register']);
+Route::post('/registerPrueba', [AuthController::class, 'registerPrueba']);
 
 Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     // Obtener el usuario autenticado
