@@ -60,7 +60,7 @@ class AuthController extends Controller
             'password' => Hash::make($request->password),
         ]);
 
-          $user->assignRole('client');
+        $user->assignRole('InSituSupport');
 
         $token = $user->createToken('token');
 
