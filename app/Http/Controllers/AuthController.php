@@ -25,7 +25,7 @@ class AuthController extends Controller
         $tokenModel = $token->accessToken;
         $tokenModel->expires_at = Carbon::now()->addWeeks(2);
         $tokenModel->save();
-
+ 
         return response()->json([
         'token' => $token->plainTextToken,
         'user' => [
